@@ -1,0 +1,48 @@
+{
+  "enfermedades": {
+    "0": {
+      "nombre": "Enfermedad del Dragón Amarillo",
+      "agente_causal": "Candidatus Liberibacter asiaticus (bacteria)",
+      "recomendaciones": {
+        "cultivo": "Cítricos (naranja, limón, mandarina, toronja)",
+        "descripcion": "Enfermedad bacteriana destructiva que causa amarillamiento asimétrico en hojas, frutos pequeños y deformes, y eventual muerte del árbol. Transmitida por el psílido asiático de los cítricos (Diaphorina citri).",
+        "medidas_culturales": [
+          "Eliminación inmediata de árboles infectados (erradicación).",
+          "Uso de material de propagación certificado y libre de la enfermedad.",
+          "Control del vector (psílido asiático) con monitoreo constante.",
+          "Instalación de mallas antiáfidas en viveros.",
+          "Mantener los huertos libres de brotes nuevos innecesarios (el psílido se alimenta de brotes tiernos).",
+          "Evitar trasplantar plantas de viveros no certificados.",
+          "Eliminación de plantas hospederas alternativas del psílido (rutáceas silvestres).",
+          "Manejo de bordes de huerto para reducir presión del vector."
+        ],
+        "manejo_quimico": [
+          "Aplicación de insecticidas sistémicos (imidacloprid, thiamethoxam) en suelo para control del psílido.",
+          "Aplicaciones foliares de insecticidas de contacto (malathion, dimetoato) cuando se detecte el vector.",
+          "Rotación de insecticidas para evitar resistencia en el psílido.",
+          "Aplicación de aceites minerales o jabones insecticidas como complemento.",
+          "IMPORTANTE: No hay cura bacteriana; el control es exclusivamente del vector y erradicación de infectados."
+        ],
+        "monitoreo": "Inspeccionar mensualmente hojas nuevas en busca de amarillamiento asimétrico. Colocar trampas amarillas para monitoreo del psílido. Condiciones favorables: temperaturas 25-30°C. El vector puede transmitir la bacteria en minutos de alimentación."
+      }
+    },
+    "1": {
+      "nombre": "Hoja Saludable",
+      "recomendaciones": {
+        "cultivo": "Cítricos",
+        "descripcion": "Hoja sin síntomas de enfermedades. Color verde uniforme, venación normal, sin manchas ni deformaciones.",
+        "medidas_preventivas": [
+          "Inspección regular del follaje (cada 15-30 días).",
+          "Mantener nutrición balanceada (nitrógeno, hierro, zinc, manganeso).",
+          "Riego adecuado sin estrés hídrico ni encharcamiento.",
+          "Control de malezas alrededor del huerto.",
+          "Monitoreo del psílido asiático con trampas amarillas.",
+          "Aplicación preventiva de fertilizantes foliares si hay deficiencias.",
+          "Podas sanitarias para mejorar aireación y penetración de luz.",
+          "Registro fotográfico del estado del follaje para comparaciones futuras."
+        ],
+        "monitoreo": "Revisar bordes y envés de hojas nuevas. Cualquier cambio en coloración, manchas o crecimiento anormal requiere consulta inmediata con un ingeniero agrónomo."
+      }
+    }
+  }
+}
